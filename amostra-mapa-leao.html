@@ -1,0 +1,227 @@
+<title>Mapa da Prosperidade 2027</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: um relatório editorial em coluna única, aberto por uma roda zodiacal; cada planeta é um capítulo com seu glifo, texto e conselho. */
+:root{
+  --paper:#F5F2F7; --panel:#ECE5EF; --ink:#2A1730; --muted:#6E5C74; --line:#D9CEDD;
+  --gold:#9A6F22; --rose:#B4566B; --gold-soft:#E9D9B8;
+  --display:"Cormorant","Cormorant Garamond",Georgia,serif;
+  --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"DM Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#1A0F1F; --panel:#251829; --ink:#F1E8F2; --muted:#B5A3BA; --line:#3B2A40;
+  --gold:#D8B26A; --rose:#E08A9C; --gold-soft:#3A2B22; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#1A0F1F; --panel:#251829; --ink:#F1E8F2; --muted:#B5A3BA; --line:#3B2A40;
+  --gold:#D8B26A; --rose:#E08A9C; --gold-soft:#3A2B22; color-scheme:dark}
+
+body{background:var(--paper);color:var(--ink);font:400 16px/1.7 var(--body)}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+.sample{font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center;padding-block:14px;border-bottom:1px solid var(--line)}
+.sample b{color:var(--rose);font-weight:500}
+
+.cover{display:grid;grid-template-columns:1fr 260px;gap:32px;align-items:center;padding-block:48px 40px;border-bottom:1px solid var(--line)}
+.cover>*{min-width:0}
+.eyebrow{font:500 11px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+h1{font:500 italic clamp(40px,7vw,64px)/1 var(--display);margin:12px 0 16px;text-wrap:balance}
+h1 span{display:block;font-style:normal;font-weight:600}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:14px;margin:0}
+.meta dt{font:400 12px/1.9 var(--mono);color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.meta dd{margin:0;font-weight:600}
+#wheel{width:100%;max-width:260px;height:auto;justify-self:center}
+
+.lead{padding-block:40px;border-bottom:1px solid var(--line)}
+.lead p{font:500 italic 24px/1.45 var(--display);margin:0;text-wrap:pretty}
+.code{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:28px}
+.code div{background:var(--paper);padding:16px 12px;text-align:center}
+.code .g{font:500 28px/1 var(--display);color:var(--gold);display:block}
+.code strong{display:block;font-size:13px;margin-top:8px}
+.code em{font:400 12px/1.4 var(--mono);color:var(--muted);font-style:normal}
+
+.sky{padding-block:40px;border-bottom:1px solid var(--line)}
+h2{font:600 32px/1.15 var(--display);margin:6px 0 16px;text-wrap:balance}
+.phases{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.phase{background:var(--panel);padding:20px;border-radius:4px;min-width:0}
+.phase h3{font:600 20px/1.2 var(--display);margin:4px 0 8px}
+.phase p{margin:0;font-size:15px}
+
+.planet{display:grid;grid-template-columns:72px 1fr;gap:24px;padding-block:44px;border-bottom:1px solid var(--line)}
+.planet>*{min-width:0}
+.glyph{font:500 64px/1 var(--display);color:var(--gold);text-align:center;padding-top:6px}
+.planet h2{margin-top:4px}
+.planet h2 small{display:block;font:500 italic 20px/1.3 var(--display);color:var(--muted);margin-top:6px}
+.planet p{margin:0 0 14px;max-width:62ch}
+.when{display:inline-flex;gap:8px;align-items:baseline;font:500 12px/1 var(--mono);letter-spacing:.06em;color:var(--rose);border:1px solid currentColor;padding:7px 10px;border-radius:999px;margin-bottom:16px}
+.advice{margin:20px 0 0;padding:18px 20px;background:var(--gold-soft);border-radius:4px}
+.advice .eyebrow{display:block;margin-bottom:6px}
+.advice p{margin:0;font:500 italic 21px/1.4 var(--display);color:var(--ink)}
+
+.cal{padding-block:44px;border-bottom:1px solid var(--line)}
+.tl{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:130px 1fr;gap:16px;padding-block:14px;border-top:1px solid var(--line)}
+.tl li>*{min-width:0}
+.tl time{font:500 13px/1.6 var(--mono);color:var(--gold);font-variant-numeric:tabular-nums}
+.tl strong{display:block}
+.tl span{color:var(--muted);font-size:15px}
+
+.mars{padding-block:48px;border-bottom:1px solid var(--line)}
+.mars p{max-width:62ch;margin:0 0 12px}
+.affirm{text-align:center;padding-block:56px 40px}
+.affirm p{font:500 italic clamp(26px,4.5vw,34px)/1.35 var(--display);margin:12px auto 0;max-width:30ch;text-wrap:balance}
+.sign{text-align:center;color:var(--muted);font-size:14px}
+.sign strong{display:block;color:var(--ink);font:600 22px/1.3 var(--display)}
+.note{margin-top:40px;font-size:13px;color:var(--muted);text-align:center;max-width:60ch;margin-inline:auto}
+
+@media (max-width:640px){
+  .cover{grid-template-columns:1fr;padding-block:32px}
+  #wheel{max-width:220px;grid-row:1}
+  .code{grid-template-columns:1fr 1fr}
+  .phases{grid-template-columns:1fr}
+  .planet{grid-template-columns:1fr;gap:4px}
+  .glyph{text-align:left;font-size:48px}
+  .tl li{grid-template-columns:1fr;gap:2px}
+}
+@media (prefers-reduced-motion:no-preference){
+  #wheel .ring{transform-origin:130px 130px;animation:turn 120s linear infinite}
+  @keyframes turn{to{transform:rotate(360deg)}}
+}
+</style>
+
+<div class="sample">Amostra para aprovação · <b>identidade visual provisória</b> · dados fictícios</div>
+
+<main class="wrap">
+
+  <section class="cover">
+    <div>
+      <div class="eyebrow">O Código da Prosperidade · 2027</div>
+      <h1>Mapa da Prosperidade <span>de Mariana</span></h1>
+      <dl class="meta">
+        <dt>Nascimento</dt><dd>08/08/1990</dd>
+        <dt>Signo solar</dt><dd>Leão · Fogo</dd>
+        <dt>Regente</dt><dd>Sol</dd>
+        <dt>Ciclo</dt><dd>Janeiro a dezembro de 2027</dd>
+      </dl>
+    </div>
+    <svg id="wheel" viewBox="0 0 260 260" role="img" aria-label="Roda zodiacal com o signo de Leão em destaque"></svg>
+  </section>
+
+  <section class="lead">
+    <p>Em 2027, Júpiter apresenta dois caminhos para a prosperidade: primeiro, a coragem de reconhecer a sua luz. Depois, a sabedoria de transformar seus talentos em realizações concretas.</p>
+    <div class="code" aria-label="Os quatro planetas do Código da Prosperidade">
+      <div><span class="g">♃&#xFE0E;</span><strong>Júpiter</strong><em>expande</em></div>
+      <div><span class="g">♀&#xFE0E;</span><strong>Vênus</strong><em>valoriza</em></div>
+      <div><span class="g">♂&#xFE0E;</span><strong>Marte</strong><em>conquista</em></div>
+      <div><span class="g">☿&#xFE0E;</span><strong>Mercúrio</strong><em>negocia</em></div>
+    </div>
+  </section>
+
+  <section class="sky">
+    <div class="eyebrow">O céu de 2027</div>
+    <h2>Dois movimentos de Júpiter</h2>
+    <p>Para a leonina, este é um dos ciclos mais significativos do ano. O tema central é reconhecer a própria identidade, ampliar a autoconfiança e transformar talentos em recursos materiais.</p>
+    <div class="phases">
+      <div class="phase"><div class="eyebrow">1ª parte do ano</div><h3>Júpiter em Leão</h3><p>Crescimento pessoal, imagem, liderança e novos começos. Até abril, revise planos e fortaleça a confiança. Depois, o período favorece maior exposição profissional e iniciativas próprias.</p></div>
+      <div class="phase"><div class="eyebrow">2ª parte do ano</div><h3>Júpiter em Virgem</h3><p>A atenção vai para dinheiro, remuneração, patrimônio e valorização do trabalho. Boa fase para rever preços, estruturar fontes de renda e administrar as finanças com mais consciência.</p></div>
+    </div>
+  </section>
+
+  <section class="planet">
+    <div class="glyph" aria-hidden="true">♃&#xFE0E;</div>
+    <div>
+      <div class="eyebrow">Júpiter · expansão</div>
+      <h2>Leão <small>O reconhecimento do próprio valor</small></h2>
+      <p>Júpiter atravessa o seu signo na primeira metade do ano e ilumina tudo o que diz respeito a quem você é e a como você se apresenta. É hora de deixar de esconder seus talentos.</p>
+      <p>Quando ele passa para Virgem, a expansão desce para o concreto: o quanto você cobra, de onde vem a sua renda e como você cuida daquilo que já construiu.</p>
+      <div class="advice"><span class="eyebrow">Mensagem da prosperidade</span><p>Quando você reconhece sua luz, aprende também a valorizar aquilo que produz.</p></div>
+    </div>
+  </section>
+
+  <section class="planet">
+    <div class="glyph" aria-hidden="true">♀&#xFE0E;</div>
+    <div>
+      <div class="eyebrow">Vênus · magnetismo</div>
+      <h2>Leão <small>O magnetismo da imagem e do reconhecimento</small></h2>
+      <div class="when"><span>Período em destaque</span> 14/05 – 08/06 · Carreira e reconhecimento</div>
+      <p>Vênus em Escorpião ativa a sua quarta casa solar e traz atenção à segurança emocional, à família e ao patrimônio. O período mais forte para a prosperidade profissional acontece quando Vênus em Touro atravessa a sua décima casa solar.</p>
+      <p>Nessas semanas, a energia venusiana valoriza a sua imagem profissional, a sua reputação e a capacidade de conquistar reconhecimento. É uma boa fase para apresentar projetos e fortalecer relações de trabalho.</p>
+      <div class="advice"><span class="eyebrow">Conselho de Vênus</span><p>Seu brilho se torna ainda mais poderoso quando está acompanhado de competência e autenticidade.</p></div>
+    </div>
+  </section>
+
+  <section class="planet">
+    <div class="glyph" aria-hidden="true">♂&#xFE0E;</div>
+    <div>
+      <div class="eyebrow">Marte · ação</div>
+      <h2>Leão <small>A coragem de mostrar seus talentos ao mundo</small></h2>
+      <div class="when"><span>Movimento direto a partir de</span> 01/04</div>
+      <p>Durante a retrogradação, Marte toca as questões de autoestima e pede uma revisão profunda da autoconfiança, da sua forma de se posicionar e da coragem de assumir o protagonismo.</p>
+      <p>Depois de abril, a energia marciana ajuda a retomar iniciativas, divulgar talentos e fortalecer sua presença profissional. Com Júpiter também em Leão, expansão e iniciativa pessoal caminham juntas. O desafio será não confundir liderança com necessidade de aprovação.</p>
+      <div class="advice"><span class="eyebrow">Conselho de Marte</span><p>Você não precisa esperar que alguém reconheça sua luz para começar a ocupar seu lugar.</p></div>
+    </div>
+  </section>
+
+  <section class="planet">
+    <div class="glyph" aria-hidden="true">☿&#xFE0E;</div>
+    <div>
+      <div class="eyebrow">Mercúrio · comunicação</div>
+      <h2>Leão <small>A comunicação que desperta reconhecimento</small></h2>
+      <p>Mercúrio em Leão destaca a sua expressão pessoal, a comunicação e a apresentação dos seus talentos. É um bom período para divulgar projetos, dar entrevistas, apresentar ideias e reforçar sua presença profissional.</p>
+      <p>A prosperidade vem pela comunicação autêntica e pela capacidade de inspirar outras pessoas.</p>
+      <div class="advice"><span class="eyebrow">Conselho de Mercúrio</span><p>Sua voz tem valor. Aprenda a comunicar seus talentos sem depender da aprovação de todos.</p></div>
+    </div>
+  </section>
+
+  <section class="cal">
+    <div class="eyebrow">Seu calendário</div>
+    <h2>As datas que pedem atenção</h2>
+    <ol class="tl">
+      <li><time>jan – mar</time><div><strong>Marte retrógrado</strong><span>Revisar autoconfiança e a forma de se posicionar. Planejar antes de agir.</span></div></li>
+      <li><time>até abril</time><div><strong>Júpiter em Leão · fase de preparo</strong><span>Rever planos e fortalecer a confiança.</span></div></li>
+      <li><time>01/04</time><div><strong>Marte volta ao movimento direto</strong><span>Retomar iniciativas e divulgar seus talentos.</span></div></li>
+      <li><time>14/05 – 08/06</time><div><strong>Vênus na sua décima casa solar</strong><span>Janela de magnetismo para carreira e reconhecimento.</span></div></li>
+      <li><time>2º semestre</time><div><strong>Júpiter entra em Virgem</strong><span>Rever preços, estruturar fontes de renda e organizar as finanças.</span></div></li>
+    </ol>
+  </section>
+
+  <section class="mars">
+    <div class="eyebrow">A mensagem de Marte para a mulher</div>
+    <h2>O despertar da guerreira interior</h2>
+    <p>Dentro de cada mulher existe uma força que, muitas vezes, permaneceu adormecida. A força de quem deseja conquistar seus sonhos, mas aprendeu a ter medo de desagradar.</p>
+    <p>A verdadeira guerreira não precisa viver em constante batalha. Sua força está na consciência de suas escolhas, e sua coragem é a capacidade de agir apesar do medo.</p>
+    <p>Júpiter pode ampliar os horizontes. Vênus pode despertar o merecimento. Mas é Marte quem convida você a dar o primeiro passo.</p>
+  </section>
+
+  <section class="affirm">
+    <div class="eyebrow">Sua ativação para 2027</div>
+    <p>Eu sei o que quero. Reconheço meu valor e tenho coragem para conquistar meu lugar no mundo.</p>
+  </section>
+
+  <div class="sign"><strong>Gláucia Prado</strong>Astróloga, Terapeuta Junguiana e Consteladora Familiar</div>
+  <p class="note">As previsões são baseadas na interpretação simbólica dos movimentos planetários e não representam garantias de acontecimentos ou resultados financeiros.</p>
+</main>
+
+<script>
+(function(){
+  var svg=document.getElementById('wheel'),NS='http://www.w3.org/2000/svg',c=130;
+  var g=['♈','♉','♊','♋','♌','♍','♎','♏','♐','♑','♒','♓'],active=4;
+  function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e}
+  var ring=el('g',{'class':'ring'});
+  el('circle',{cx:c,cy:c,r:124,fill:'none',stroke:'var(--line)','stroke-width':1},ring);
+  el('circle',{cx:c,cy:c,r:92,fill:'none',stroke:'var(--line)','stroke-width':1},ring);
+  for(var i=0;i<12;i++){
+    var a0=(i*30-90-15)*Math.PI/180,a1=(i*30-90+15)*Math.PI/180,am=(i*30-90)*Math.PI/180;
+    el('line',{x1:c+92*Math.cos(a0),y1:c+92*Math.sin(a0),x2:c+124*Math.cos(a0),y2:c+124*Math.sin(a0),stroke:'var(--line)'},ring);
+    if(i===active){
+      el('path',{d:'M'+(c+92*Math.cos(a0))+' '+(c+92*Math.sin(a0))+' A92 92 0 0 1 '+(c+92*Math.cos(a1))+' '+(c+92*Math.sin(a1))+' L'+(c+124*Math.cos(a1))+' '+(c+124*Math.sin(a1))+' A124 124 0 0 0 '+(c+124*Math.cos(a0))+' '+(c+124*Math.sin(a0))+'Z',fill:'var(--gold)',opacity:.9},ring);
+    }
+    var t=el('text',{x:c+108*Math.cos(am),y:c+108*Math.sin(am),'text-anchor':'middle','dominant-baseline':'central','font-size':16,fill:i===active?'var(--paper)':'var(--muted)','font-family':'Segoe UI Symbol,DejaVu Sans,sans-serif'},ring);
+    t.textContent=g[i]+'︎';
+  }
+  el('circle',{cx:c,cy:c,r:58,fill:'var(--panel)'});
+  var s=el('text',{x:c,y:c-6,'text-anchor':'middle','font-size':44,fill:'var(--gold)','font-family':'Segoe UI Symbol,DejaVu Sans,sans-serif'});s.textContent='♌︎';
+  var l=el('text',{x:c,y:c+26,'text-anchor':'middle','font-size':11,'letter-spacing':'2',fill:'var(--muted)','font-family':'DM Mono,monospace'});l.textContent='LEÃO';
+})();
+</script>

@@ -1,0 +1,39 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "codigo-prosperidade",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-06-01",
+
+  // Arquivos estáticos (formulário, página de obrigado). O Worker responde primeiro nas rotas dinâmicas.
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/mapa/*", "/previa"]
+  },
+
+  // Banco de dados. Na publicação, troque database_id pelo id que o comando
+  // "npx wrangler d1 create codigo-prosperidade" mostrar.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "codigo-prosperidade",
+      "database_id": "646ad7a8-369e-46f7-b01c-066aeae16d2c",
+      "migrations_dir": "migrations"
+    }
+  ],
+
+  // Configurações que não são segredo. Chaves (Resend, Mercado Pago) ficam no .env local
+  // e, na publicação, em "npx wrangler secret put NOME".
+  // Endereço definitivo do site (o Cloudflare cria o DNS e o certificado sozinho).
+  "routes": [
+    { "pattern": "glauciapradoastrologia.com.br", "custom_domain": true },
+    { "pattern": "www.glauciapradoastrologia.com.br", "custom_domain": true }
+  ],
+
+  "vars": {
+    "SITE_URL": "https://glauciapradoastrologia.com.br",
+    "PRODUTO": "Mapa da Prosperidade 2027",
+    "PRECO": "26.00",
+    "EMAIL_FROM": "Gláucia Prado <mapa@glauciapradoastrologia.com.br>"
+  }
+}

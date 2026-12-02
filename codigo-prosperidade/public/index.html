@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa da Prosperidade 2027 · Gláucia Prado</title>
+<meta name="description" content="Receba o seu Mapa da Prosperidade 2027: as tendências de Júpiter, Vênus, Marte e Mercúrio para o seu signo, com calendário do ano e conselhos práticos.">
+<meta property="og:title" content="Mapa da Prosperidade 2027 · Gláucia Prado">
+<meta property="og:description" content="As tendências de Júpiter, Vênus, Marte e Mercúrio para o seu signo em 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* Design aprovado no Stitch (projeto 16964515399017513582). Cores provisórias até a identidade da cliente. */
+:root{
+  --night:#1A0F1F; --night-2:#231728; --night-3:#271B2C; --night-4:#150A1A;
+  --pearl:#F0DCF4; --pearl-2:#E5CDEA; --ink:#1A0F1F;
+  --text:#F0DCF4; --text-2:#D1C5B4; --gold:#EAC076; --gold-2:#C9A25B; --gold-dark:#785919;
+  --rose:#7E2C41; --line:rgba(234,192,118,.25);
+  --serif:"Playfair Display",Georgia,serif; --sans:"Manrope",system-ui,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--text);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(24px,env(safe-area-inset-left))}
+section{padding-block:96px}
+.label{font:600 12px/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.center{text-align:center}
+.serif{font-family:var(--serif)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold-2);color:var(--night);font:700 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:18px 32px;border-radius:4px;text-decoration:none;border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--gold)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* topo */
+header{position:sticky;top:0;z-index:10;background:rgba(26,15,31,.85);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.04)}
+header .wrap{height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font:400 21px/1 var(--serif);color:var(--gold);text-decoration:none}
+.logo span{color:var(--text-2)}
+header .btn{padding:12px 18px;font-size:11px}
+.top-actions{display:flex;align-items:center;gap:20px}
+.ja{color:var(--text-2);font:600 13px/1 var(--sans);text-decoration:none;white-space:nowrap}
+.ja:hover{color:var(--gold)}
+
+.hero{padding-block:80px 96px}
+.hero-grid{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:center;margin-top:48px}
+.hero-grid>*{min-width:0}
+h1{font:italic 400 clamp(40px,5.6vw,64px)/1.12 var(--serif);letter-spacing:-.02em;margin:0 0 28px;text-wrap:balance}
+.hero p{font-size:18px;line-height:1.7;color:var(--text-2);max-width:36rem;margin:0 0 40px}
+.phone{width:100%;max-width:320px;margin-left:auto;background:var(--night-4);border-radius:32px;padding:16px;box-shadow:0 30px 80px -20px rgba(0,0,0,.7)}
+.phone-in{background:var(--night);border-radius:24px;padding:24px;text-align:center}
+.phone-in .bar{width:48px;height:4px;border-radius:9px;background:rgba(234,192,118,.3);margin:0 auto 24px}
+.phone-in h2{font:italic 400 22px/1.3 var(--serif);margin:8px 0 12px}
+.phone-in svg{width:190px;height:190px;display:block;margin:8px auto}
+.phone-foot{display:flex;justify-content:space-between;margin-top:16px;font:600 10px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--text-2)}
+.phone-foot b{color:var(--gold);font-weight:600}
+
+/* dor */
+.light{background:var(--pearl);color:var(--ink)}
+.pain h2{font:italic 400 clamp(30px,4vw,48px)/1.2 var(--serif);max-width:52rem;margin:0 auto 32px;text-wrap:balance}
+.pain p{max-width:40rem;margin:0 auto 40px;font-size:18px;color:rgba(26,15,31,.78)}
+.pain .quote{font:italic 400 clamp(24px,3vw,32px)/1.3 var(--serif);color:var(--rose);margin:0 auto;max-width:none;text-wrap:balance}
+
+/* planetas */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px}
+.card{background:var(--night-3);border-radius:6px;padding:32px}
+.card .g{font:400 56px/1 var(--serif);color:var(--gold);display:block;margin-bottom:24px}
+.card h3{font:400 24px/1.3 var(--serif);margin:0}
+.card .label{font-size:11px;display:block;margin:4px 0 16px}
+.card p{margin:0;font-size:14px;line-height:1.6;color:var(--text-2)}
+
+/* céu */
+.sky{background:var(--night-2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:56px}
+.two>div{background:var(--night);border-radius:6px;padding:40px}
+.two h3{font:italic 400 30px/1.3 var(--serif);margin:12px 0 16px}
+.two p{margin:0;color:var(--text-2)}
+
+/* recebe */
+.list{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:56rem;margin:56px auto 40px;padding:0;list-style:none}
+.list li{display:flex;gap:16px;align-items:flex-start;background:var(--pearl-2);border-radius:6px;padding:20px}
+.list svg{flex:none;width:20px;height:20px;margin-top:3px;color:var(--gold-dark)}
+.pill{display:inline-block;font:600 11px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--rose);background:rgba(126,44,65,.1);padding:12px 24px;border-radius:4px}
+
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;max-width:64rem;margin:56px auto 0;padding:0;list-style:none}
+.steps li{background:var(--night-3);border-radius:6px;padding:32px;text-align:center;font-weight:600}
+.steps b{display:block;font:400 56px/1 var(--serif);color:var(--gold);margin-bottom:16px}
+
+/* compra */
+.buy{background:var(--night-2);scroll-margin-top:40px}
+.form-card{max-width:560px;margin:0 auto;background:var(--pearl);color:var(--ink);border-radius:10px;padding:48px;box-shadow:0 30px 80px -24px rgba(0,0,0,.6)}
+.form-card h2{font:italic 400 32px/1.25 var(--serif);margin:0 0 8px;text-align:center}
+.price{font:400 64px/1 var(--serif);color:var(--gold-dark);text-align:center;margin-bottom:40px}
+form{display:grid;gap:22px}
+.field{display:grid;gap:8px;font:600 11px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:rgba(26,15,31,.7)}
+.field .opt{letter-spacing:.16em;color:rgba(26,15,31,.5)}
+input{font:400 16px/1.4 var(--sans);letter-spacing:0;text-transform:none;color:var(--ink);background:var(--pearl-2);border:1px solid transparent;border-radius:4px;padding:14px 16px;width:100%}
+input::placeholder{color:rgba(26,15,31,.4)}
+input:focus{border-color:var(--gold-dark);outline:none;background:#EBD6EF}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.row>*{min-width:0}
+.hint{font:400 13px/1.5 var(--sans);color:rgba(26,15,31,.6);margin:-12px 0 0}
+form .btn{width:100%;margin-top:4px}
+.secure{font-size:13px;color:rgba(26,15,31,.6);text-align:center;margin:0}
+.msg{font-size:14px;padding:12px 14px;border-radius:6px;margin:0}
+.err{background:#F8E0E6;color:#8E2A43}
+
+/* autora */
+.author{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:center;max-width:64rem;margin:0 auto}
+.author>*{min-width:0}
+.photo{width:256px;height:320px;border-radius:160px;background:var(--night);margin:0 auto;padding:8px;box-shadow:0 20px 50px -20px rgba(26,15,31,.5)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;border-radius:150px;display:block}
+.author h2{font:400 clamp(26px,3vw,32px)/1.3 var(--serif);margin:16px 0 20px}
+.author .bio{font-size:17px;line-height:1.7;color:rgba(26,15,31,.8);margin:0 0 28px;max-width:38rem}
+.author blockquote{margin:0;font:italic 400 22px/1.5 var(--serif);color:var(--rose);background:var(--pearl-2);border-radius:6px;padding:24px}
+
+/* faq */
+.faq{max-width:48rem;margin:56px auto 0;display:grid;gap:14px}
+details{background:var(--night-3);border-radius:6px}
+summary{list-style:none;cursor:pointer;padding:20px 24px;font-weight:600;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:9px;height:9px;flex:none;margin-top:6px;border-right:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:rotate(-135deg)}
+details p{margin:0;padding:0 24px 22px;color:var(--text-2)}
+
+footer{background:var(--night-4);padding-block:48px;text-align:center;font-size:14px;color:rgba(209,197,180,.8)}
+footer p{margin:0 auto 12px;max-width:52rem}
+.insta{display:inline-flex;align-items:center;gap:8px;color:var(--gold);text-decoration:none;font-weight:600;margin-top:8px}
+.insta:hover{color:var(--text)}
+
+@media (max-width:960px){
+  .cards{grid-template-columns:1fr 1fr}
+  .hero-grid,.author{grid-template-columns:1fr}
+  .phone{margin:0 auto}
+}
+@media (max-width:640px){
+  section{padding-block:64px}
+  .hero{padding-block:40px 64px}
+  .hero-grid{margin-top:24px;gap:48px}
+  .cards,.two,.list,.steps,.row{grid-template-columns:1fr}
+  .form-card{padding:32px 22px}
+  .two>div{padding:28px}
+  header .btn{display:none}
+}
+@media (prefers-reduced-motion:no-preference){.phone svg .ring{transform-origin:100px 100px;animation:turn 120s linear infinite}@keyframes turn{to{transform:rotate(360deg)}}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#">O Código da Prosperidade <span>· 2027</span></a>
+    <nav class="top-actions">
+      <a class="ja" href="/meu-mapa">Já comprei</a>
+      <a class="btn" href="#comprar">Quero meu mapa</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="label">O Código da Prosperidade · 2027</div>
+      <div class="hero-grid">
+        <div>
+          <h1>E se 2027 fosse o ano em que você reconhece seu valor e transforma seus talentos em prosperidade?</h1>
+          <p>Receba o seu Mapa da Prosperidade 2027: as tendências de Júpiter, Vênus, Marte e Mercúrio para o seu signo, com calendário do ano e conselhos práticos.</p>
+          <a class="btn" href="#comprar">Quero meu mapa · R$&nbsp;<span class="preco">26</span></a>
+        </div>
+        <div class="phone" aria-hidden="true">
+          <div class="phone-in">
+            <div class="bar"></div>
+            <div class="label" style="font-size:10px">Edição pessoal</div>
+            <h2>Mapa da Prosperidade de Mariana</h2>
+            <svg id="wheel" viewBox="0 0 200 200"></svg>
+            <div class="phone-foot"><span>Sol em Leão</span><b>2027</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="light pain center">
+    <div class="wrap">
+      <h2>Você trabalha muito, cuida de todos, assume mil responsabilidades… mas quando chega a hora dos seus próprios sonhos, parece que algo trava?</h2>
+      <p>Muita gente cresceu ouvindo que prosperar exige sacrifício, esforço infinito e abrir mão de si. Como se o sucesso financeiro fosse incompatível com a leveza, o prazer e a própria essência.</p>
+      <p class="quote">A prosperidade também é uma expressão de quem você é.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="label center">O Código da Prosperidade</div>
+      <div class="cards">
+        <div class="card"><span class="g" aria-hidden="true">♃&#xFE0E;</span><h3>Júpiter</h3><span class="label">expande</span><p>Expansão, confiança e oportunidades que abrem caminhos novos.</p></div>
+        <div class="card"><span class="g" aria-hidden="true">♀&#xFE0E;</span><h3>Vênus</h3><span class="label">valoriza</span><p>Dinheiro, valores pessoais, magnetismo e senso de merecimento.</p></div>
+        <div class="card"><span class="g" aria-hidden="true">♂&#xFE0E;</span><h3>Marte</h3><span class="label">conquista</span><p>Coragem, iniciativa e ação direcionada para tirar planos do papel.</p></div>
+        <div class="card"><span class="g" aria-hidden="true">☿&#xFE0E;</span><h3>Mercúrio</h3><span class="label">negocia</span><p>Comunicação, negócios, acordos e estratégia clara para prosperar.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sky">
+    <div class="wrap">
+      <div class="label center">O céu de 2027</div>
+      <div class="two">
+        <div><div class="label">1ª parte do ano</div><h3>Júpiter em Leão: reconhecer sua luz</h3><p>Um período de visibilidade, autoconfiança e expressão criativa. O céu convida você a ocupar seu espaço e a reconhecer o brilho único do seu trabalho.</p></div>
+        <div><div class="label">2ª parte do ano</div><h3>Júpiter em Virgem: transformar sua luz em realização</h3><p>O momento de dar forma concreta às ideias: método, organização e cuidado para que o seu talento se traduza em resultados reais.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="light center">
+    <div class="wrap">
+      <div class="label" style="color:var(--gold-dark)">O que você recebe</div>
+      <ul class="list" style="text-align:left">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg>Página pessoal do seu mapa, com seu nome e seu signo</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg>As tendências de Júpiter, Vênus, Marte e Mercúrio para você</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg>Sua janela de magnetismo de Vênus em 2027</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg>Calendário com as datas que pedem atenção</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg>Conselhos de cada planeta e sua ativação para o ano</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/></svg>Versão em PDF para baixar e guardar</li>
+      </ul>
+      <span class="pill">Entrega por e-mail logo após o pagamento</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="label center">Como funciona</div>
+      <ol class="steps">
+        <li><b>01</b>Preencha seus dados de nascimento</li>
+        <li><b>02</b>Pague com Pix ou cartão pelo Mercado Pago</li>
+        <li><b>03</b>Receba seu mapa no e-mail em minutos</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="buy" id="comprar">
+    <div class="wrap">
+      <div class="form-card">
+        <h2>Receba seu Mapa da Prosperidade 2027</h2>
+        <div class="price">R$ <span class="preco">26</span></div>
+        <form id="f" novalidate>
+          <label class="field" for="nome">Nome<input id="nome" name="nome" autocomplete="name" placeholder="Seu nome" required></label>
+          <label class="field" for="email">E-mail<input id="email" name="email" type="email" autocomplete="email" placeholder="seu@email.com" required></label>
+          <label class="field" for="nascimento">Data de nascimento<input id="nascimento" name="nascimento" type="text" inputmode="numeric" autocomplete="bday" placeholder="dd/mm/aaaa" maxlength="10" required></label>
+          <div class="row">
+            <label class="field" for="hora">Horário <span class="opt">(opcional)</span><input id="hora" name="hora" type="text" inputmode="numeric" placeholder="hh:mm" maxlength="5"></label>
+            <label class="field" for="cidade">Cidade onde nasceu<input id="cidade" name="cidade" autocomplete="address-level2" placeholder="Ex.: São Paulo, SP" required></label>
+          </div>
+          <p class="hint">Não sabe o horário? Pode deixar em branco.</p>
+          <button class="btn" id="btn" type="submit">Ir para o pagamento</button>
+          <p id="msg" class="msg" hidden></p>
+          <p class="secure">Pagamento seguro pelo Mercado Pago · Pix ou cartão · <a href="/previa?signo=leao" target="_blank" style="color:inherit">ver um mapa de exemplo</a></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="light">
+    <div class="wrap">
+      <div class="author">
+        <div class="photo"><img src="/glaucia-prado.jpg" alt="Gláucia Prado, astróloga" width="640" height="959" loading="lazy"></div>
+        <div>
+          <div class="label" style="color:var(--gold-dark)">Sobre a autora</div>
+          <h2>Gláucia Prado — Astróloga, Terapeuta Junguiana e Consteladora Familiar</h2>
+          <p class="bio">Meu nome é Gláucia Muniz Prado. Sou piracicabana, advogada e astróloga com especialidade em astrologia psicológica, pós-graduada em psicologia analítica e consteladora familiar. E mãe de dois moços lindos!</p>
+          <blockquote>“Os astros simbolizam caminhos e possibilidades. Mas é você quem escolhe os passos que deseja dar.”</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="label center">Perguntas frequentes</div>
+      <div class="faq">
+        <details><summary>Preciso saber meu horário de nascimento?</summary><p>Não. O mapa é feito pelo seu signo solar, que depende só da data de nascimento. O horário é opcional.</p></details>
+        <details><summary>Como recebo o mapa?</summary><p>Logo após a confirmação do pagamento, você recebe um e-mail com o link da sua página pessoal. Nela você também pode baixar o mapa em PDF.</p></details>
+        <details><summary>Quais formas de pagamento?</summary><p>Pix e cartão de crédito, com segurança pelo Mercado Pago. O Pix costuma ser aprovado em segundos.</p></details>
+        <details><summary>Não encontrei o e-mail, e agora?</summary><p>Confira a aba Atualizações e a pasta de Spam. Você também pode abrir seu mapa a qualquer momento em <a href="/meu-mapa" style="color:var(--gold)">Acessar meu mapa</a>, digitando o e-mail da compra e a sua data de nascimento.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>As previsões são baseadas na interpretação simbólica dos movimentos planetários e não representam garantias de acontecimentos ou resultados financeiros.</p>
+    <p><a class="insta" href="https://www.instagram.com/glauciapradoastrologia/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@glauciapradoastrologia</a></p>
+    <p class="label" style="font-size:11px">© 2026 Gláucia Prado</p>
+  </div>
+</footer>
+
+<script>
+  // Roda zodiacal do celular de exemplo (Leão em destaque).
+  (function () {
+    const svg = document.getElementById('wheel'), NS = 'http://www.w3.org/2000/svg', c = 100, active = 4;
+    const g = ['♈','♉','♊','♋','♌','♍','♎','♏','♐','♑','♒','♓'];
+    const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; };
+    const ring = el('g', { class: 'ring' });
+    el('circle', { cx: c, cy: c, r: 94, fill: 'none', stroke: 'rgba(234,192,118,.5)' }, ring);
+    el('circle', { cx: c, cy: c, r: 70, fill: 'none', stroke: 'rgba(234,192,118,.3)' }, ring);
+    for (let i = 0; i < 12; i++) {
+      const a0 = (i * 30 - 105) * Math.PI / 180, a1 = (i * 30 - 75) * Math.PI / 180, am = (i * 30 - 90) * Math.PI / 180;
+      el('line', { x1: c + 70 * Math.cos(a0), y1: c + 70 * Math.sin(a0), x2: c + 94 * Math.cos(a0), y2: c + 94 * Math.sin(a0), stroke: 'rgba(234,192,118,.3)' }, ring);
+      if (i === active) el('path', { d: `M${c + 70 * Math.cos(a0)} ${c + 70 * Math.sin(a0)} A70 70 0 0 1 ${c + 70 * Math.cos(a1)} ${c + 70 * Math.sin(a1)} L${c + 94 * Math.cos(a1)} ${c + 94 * Math.sin(a1)} A94 94 0 0 0 ${c + 94 * Math.cos(a0)} ${c + 94 * Math.sin(a0)}Z`, fill: '#C9A25B' }, ring);
+      const t = el('text', { x: c + 82 * Math.cos(am), y: c + 82 * Math.sin(am), 'text-anchor': 'middle', 'dominant-baseline': 'central', 'font-size': 12, fill: i === active ? '#1A0F1F' : '#D1C5B4', 'font-family': 'Segoe UI Symbol,DejaVu Sans,sans-serif' }, ring);
+      t.textContent = g[i] + '︎';
+    }
+    el('circle', { cx: c, cy: c, r: 44, fill: '#271B2C' });
+    const s = el('text', { x: c, y: c + 2, 'text-anchor': 'middle', 'dominant-baseline': 'central', 'font-size': 36, fill: '#EAC076', 'font-family': 'Segoe UI Symbol,DejaVu Sans,sans-serif' });
+    s.textContent = '♌︎';
+  })();
+
+  // Formulário
+  const f = document.getElementById('f'), btn = document.getElementById('btn'), msg = document.getElementById('msg');
+  function mask(el, parts, sep) {
+    el.addEventListener('input', () => {
+      const d = el.value.replace(/\D/g, '').slice(0, parts.reduce((a, b) => a + b, 0));
+      const out = []; let i = 0;
+      for (const n of parts) { if (i >= d.length) break; out.push(d.slice(i, i + n)); i += n; }
+      el.value = out.join(sep);
+    });
+  }
+  mask(document.getElementById('nascimento'), [2, 2, 4], '/');
+  mask(document.getElementById('hora'), [2, 2], ':');
+  function toIso(br) {
+    const m = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(br);
+    if (!m) return null;
+    const [, d, mo, y] = m, dt = new Date(Date.UTC(+y, +mo - 1, +d));
+    return dt.getUTCDate() === +d && dt.getUTCMonth() === +mo - 1 ? `${y}-${mo}-${d}` : null;
+  }
+  function showError(text, field) {
+    msg.className = 'msg err'; msg.textContent = text; msg.hidden = false;
+    if (field) document.getElementById(field).focus();
+  }
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const dados = Object.fromEntries(new FormData(f));
+    if (!dados.nome.trim()) return showError('Informe seu nome.', 'nome');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(dados.email.trim())) return showError('Informe um e-mail válido. É nele que você vai receber o mapa.', 'email');
+    dados.nascimento = toIso(dados.nascimento);
+    if (!dados.nascimento) return showError('Confira a data de nascimento. Use o formato dia/mês/ano, por exemplo 08/08/1990.', 'nascimento');
+    if (dados.hora && !/^([01]\d|2[0-3]):[0-5]\d$/.test(dados.hora)) return showError('Confira o horário. Use horas e minutos, por exemplo 14:30.', 'hora');
+    if (!dados.cidade.trim()) return showError('Informe a cidade onde você nasceu.', 'cidade');
+    btn.disabled = true; btn.textContent = 'Indo para o pagamento...'; msg.hidden = true;
+    try {
+      const r = await fetch('/api/pedido', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(dados) });
+      const d = await r.json();
+      if (r.ok && d.redirect) { window.location.href = d.redirect; return; }
+      showError(d.erro || 'Não foi possível criar o pedido. Tente de novo.');
+    } catch { showError('Não foi possível conectar. Confira sua internet e tente de novo.'); }
+    btn.disabled = false; btn.textContent = 'Ir para o pagamento';
+  });
+  if (new URLSearchParams(location.search).get('pagamento') === 'falhou') {
+    location.hash = 'comprar';
+    showError('O pagamento não foi concluído. É só tentar de novo.');
+  }
+</script>
+</body>
+</html>

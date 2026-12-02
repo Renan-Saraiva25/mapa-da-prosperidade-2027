@@ -1,0 +1,14 @@
+# Segredos e configuração local — nunca vão para o GitHub
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# Dependências e arquivos gerados
+node_modules/
+.wrangler/
+data/
+
+# Configurações locais do editor/assistente
+.claude/
+.vscode/

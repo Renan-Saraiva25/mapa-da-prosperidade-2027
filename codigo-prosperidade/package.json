@@ -1,0 +1,16 @@
+{
+  "name": "codigo-prosperidade",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "db:local": "wrangler d1 migrations apply codigo-prosperidade --local",
+    "db:remoto": "wrangler d1 migrations apply codigo-prosperidade --remote",
+    "deploy": "wrangler deploy",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "wrangler": "4.169.0"
+  }
+}
